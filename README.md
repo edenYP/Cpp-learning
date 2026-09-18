@@ -6,13 +6,15 @@ Learning C++ and making bizarre stuff.
 
 I'm currently learning C++ from scratch and building weird ideas that i can think of (sometimes maybe good, sometimes maybe shit).
 
-This repository mostly contains:
+This repository contains:
 - Learning notes
+- Data structures & algorithm written in C++
+- DSA practice problems
 - Practice programs
 - Experiments
 - Mini-projects
 
-## Current Projects
+## Projects In this repository
 
 - Hypotenuse Calculator (finished)
 - Basic Calculator (v2 finished)
@@ -26,23 +28,20 @@ This repository mostly contains:
 
 ## Planned Projects
 
-- stage based game.
-- the weather app (classic every cs guy ahh project)
+- stage based game. (in works).
 - A macro
 
   
 ## Goal
 
-Learn C++, build cool projects, and document my progress (because i have free will).
+ C++, build cool projects, and document my progress (because i have free will).
 
-## Tools I Use
+## Tools Used in this repository
 
 - Arch Linux (btw)
 - KDE Plasma
 - VS Code
 - GCC
-
-tung tung ytuftdyuigy
 - Git
 - Neovim
 
