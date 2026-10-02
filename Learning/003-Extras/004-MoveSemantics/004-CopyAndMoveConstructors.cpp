@@ -76,3 +76,31 @@ d.Showdata();
 
     return 0;
 }
+
+
+
+
+// how does moving copying works?
+
+/*
+
+1: we basically take the dynamically stored int the pointer a.data points to.
+2: we create a new data ptr that points to a NEW dynamically stored int that has the SAME rvalue that a.data points to.
+
+
+
+NOTE: NOTE: BOTH OF THE DYNAMIC INTS are completely separate objects, but they contain the same value. Therefore, they have different
+memory addresses.
+
+e.g- a.data(memory address: AX001) --> 50
+     b.data(memory address: AX002) --> 50
+
+
+
+
+
+
+
+
+
+*/
